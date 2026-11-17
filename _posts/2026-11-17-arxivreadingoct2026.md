@@ -23,7 +23,7 @@ Unfortunately, some rush to finish up some projects has immediately destroyed my
 - **Rewire and reset are all you need: Minimal resources for manipulating non-Abelions** [2610.06845](https://arxiv.org/abs/2610.06845) by Chiu Fan Bowen Lo, Rohith Sajith, Anasuya Lyons, Ashvin Vishwanath, Ruben Verresen.
 - **Spontaneous symmetry breaking at any temperature in a local one-dimensional model** [2610.07693](https://arxiv.org/abs/2610.07693) by Andrew Lucas.
 - **Entanglement manipulation and magic area-laws** [2610.08727](https://arxiv.org/abs/2610.08727) by Rafael A. Macedo, Rafael Chaves.
-- **SC♯: superconductivity intertwined with topological order** [2610.10679](https://arxiv.org/abs/2610.10679) by Zhi-Qiang Gao, Yan-Qi Wang, Hui Yang, Zhaoyu Han, Ashvin Vishwanath.
+- **SC-sharp: superconductivity intertwined with topological order** [2610.10679](https://arxiv.org/abs/2610.10679) by Zhi-Qiang Gao, Yan-Qi Wang, Hui Yang, Zhaoyu Han, Ashvin Vishwanath.
 - **Markov length can diverge in systems whose universal physics is spatially Markovian** [2610.11235](https://arxiv.org/abs/2610.11235) by Yu-Hsueh Chen, Tarun Grover.
 - **A thermally and perturbatively stable classical spin model in two dimensions** [2610.22548](https://arxiv.org/abs/2610.22548) by Shankar Balasubramanian, Margarita Davydova, Ting-Chun Lin, Ryan Thorngren.
 - **Quantum error correction well below the color code threshold** [2610.24077](https://arxiv.org/abs/2610.24077) by Ali Lavasani, Adam P. Reed, Joan M. Dreiling, Annie J. Park, Michael Mills, Matteo Puviani, Gabriel Matos, M.S. Allman, Noah Berthusen, Natalie C. Brown, Victor E. Colussi, Brian Estey, Cameron Foltz, Daniel Gresh, Reza Haghshenas, Akhil Isanaka, Nikhil Kotibhaskar, Anthony Ransford, Ciarán Ryan-Anderson, Brian Neyenhuis, David Hayes, Tzvetan S. Metodi, Andrew C. Potter.
@@ -37,7 +37,7 @@ Unfortunately, some rush to finish up some projects has immediately destroyed my
 - **Topological Quantum Error-Correcting Thresholds of a Symmetry-Enriched Toric Code** [2610.37791](https://arxiv.org/abs/2610.37791) by Jiasheng He, Ryan Thorngren
 - **Quasi-Phases of Quantum Matter** [2610.40526](https://arxiv.org/abs/2610.40526) by Nick G. Jones, Paul Fendley, Nathanan Tantivasadakarn, Ruben Verresen.
 - **Algebraic strong-to-weak symmetry breaking and partial decodability in the surface code** [2610.40567](https://arxiv.org/abs/2610.40567) by Stephen W. Yan, Yimu Bao, Sagar Vijay.
-- Algebraic theory of abelian fractons and beyond [2610.40596](https://arxiv.org/abs/2610.40596) by Wilbur Shirley, Evan Wickenden, Bowen Yang, Agnès Beaudry, Michael Hermele.
+- **Algebraic theory of abelian fractons and beyond** [2610.40596](https://arxiv.org/abs/2610.40596) by Wilbur Shirley, Evan Wickenden, Bowen Yang, Agnès Beaudry, Michael Hermele.
 
 # Notable results from OpenAI
 Unfortunately, it looks like the AI slopocalypse will continue to march on (I have many negative thoughts about the way these frontier labs are engaging with the scientific community, as well as general profileration of these tools, but that will be saved for another time). Some particular highlights:
